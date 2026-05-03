@@ -1,0 +1,127 @@
+{
+  "project_name": "GlobalAdmissionService",
+  "domain": "Education Counseling & Admissions",
+  "app_type": "hybrid_fullstack",
+  "theme_and_archetype": {
+    "theme": "LIGHT",
+    "archetype": "Archetype 1 (Organic & Earthy) blended with Archetype 4 (Swiss/High-Contrast) for trust.",
+    "rationale": "Education counseling requires immense trust from parents and aspiration from students. We are using an Organic/Warm base (Bone White/Warm Grey) combined with authoritative accents (Deep Navy) to create a premium, trustworthy, and modern aesthetic. We strictly avoid clinical or 'fintech bro' colors."
+  },
+  "colors": {
+    "background": "#FDFBF7",
+    "surface": "#FFFFFF",
+    "surface_secondary": "#F3F0E9",
+    "primary": "#0B2046",
+    "primary_hover": "#16346B",
+    "accent": "#C88A24",
+    "accent_hover": "#A87016",
+    "text_heading": "#0B2046",
+    "text_body": "#4A5568",
+    "border_subtle": "#E2E8F0",
+    "success": "#2E7D32",
+    "warning": "#ED6C02",
+    "error": "#D32F2F"
+  },
+  "typography": {
+    "heading_font": "Outfit",
+    "body_font": "Manrope",
+    "anti_patterns_enforced": "Strict ban on Inter, Roboto, or standard Sans for headings. We are using Outfit for a modern, geometric, yet friendly academic authority.",
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-none font-semibold",
+      "h2": "text-3xl sm:text-4xl lg:text-5xl tracking-tight leading-tight font-semibold",
+      "h3": "text-xl sm:text-2xl tracking-tight leading-snug font-medium",
+      "h4": "text-lg sm:text-xl font-medium",
+      "body": "text-base leading-relaxed text-[#4A5568]",
+      "small_label": "text-xs tracking-[0.2em] uppercase font-bold text-[#C88A24]"
+    }
+  },
+  "layout_and_spacing": {
+    "philosophy": "Generous Spacing Philosophy. Using p-12 to p-24 for main sections to give a premium, unhurried 'Godly' feel.",
+    "container_padding": "px-6 md:px-12 lg:px-24 py-16 lg:py-24",
+    "hero_section": "Asymmetrical layout. Large typography on the left (spanning 7 cols), overlapping image masking on the right (5 cols). Generous top padding (pt-32).",
+    "services_grid": "Bento Grid Mode A (Tetris). grid-cols-1 md:grid-cols-12 gap-6 or gap-8. Mix tall (row-span-2) and wide cards to break monotony.",
+    "borders_and_radius": "Subtle roundness (rounded-2xl or rounded-3xl) with 1px inner stroke (border-white/40 or border-[#0B2046]/10) for a premium tactile feel."
+  },
+  "surfaces_and_micro_themes": {
+    "header": "Crystal Glassmorphism. bg-white/70 backdrop-blur-xl border-b border-black/5. Must stay sticky z-50.",
+    "cards": "Neumorphic tactile variant. Flat surface bg-white, subtle shadow-sm, 1px border-[#0B2046]/5. Hover: -translate-y-1 shadow-lg border-[#C88A24]/30.",
+    "buttons": "Primary: Solid Deep Navy (#0B2046) with white text. Hover: Lighter Navy. Accent CTA: Solid Ochre (#C88A24) for the main 'Get Free Counselling' actions."
+  },
+  "components": {
+    "ui_library": "shadcn/ui",
+    "customization_rules": "Strip 'Vercel-look'. Customize border radii to match rounded-2xl. Use Manrope for form inputs.",
+    "required_components": [
+      "Form", "Input", "Textarea", "Select", "Button", "Accordion", "Table", "Card", "Dialog"
+    ]
+  },
+  "animations": {
+    "library": "framer-motion",
+    "rules": "Smooth stagger children for lists and Bento grids. Micro-interactions on buttons (scale 0.98 on tap). Smooth scrolling via Lenis (optional but recommended)."
+  },
+  "sections_required": [
+    "Header (Sticky, Links + CTA)",
+    "Hero (Headline, Trust Badges/Logos, Main CTA)",
+    "Services (Bento Grid: Engg, Medical, MBA, UG/PG)",
+    "About/Why Choose Us (Experience, Success Rate in Maharashtra)",
+    "Testimonials (Scrolling or Masonry)",
+    "FAQ (Shadcn Accordion)",
+    "Contact & Inquiry Form (Form + Google Map + Address Details)",
+    "Footer (Links, Contact, Copyright)",
+    "Admin Dashboard (Protected Route '/admin', Shadcn Table for leads)"
+  ],
+  "media": {
+    "icons_library": "lucide-react",
+    "images": [
+      {
+        "category": "Hero / Main Visual",
+        "description": "Modern university campus architecture to inspire aspiration.",
+        "url": "https://images.pexels.com/photos/27238168/pexels-photo-27238168.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "alt_text": "Modern university campus"
+      },
+      {
+        "category": "Services / Medical",
+        "description": "Medical student studying, representing MBBS/NEET counseling.",
+        "url": "https://images.pexels.com/photos/8851493/pexels-photo-8851493.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "alt_text": "Medical student studying"
+      },
+      {
+        "category": "Services / Engineering",
+        "description": "Engineering students collaborating, representing CET/JEE.",
+        "url": "https://images.unsplash.com/photo-1653539465770-2d7120d830bb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHwxfHxlbmdpbmVlcmluZyUyMHN0dWRlbnQlMjB3b3JraW5nfGVufDB8fHx8MTc3NzgwNTU4OHww&ixlib=rb-4.1.0&q=85",
+        "alt_text": "Engineering students"
+      },
+      {
+        "category": "About Us / Trust",
+        "description": "Group of Indian college students smiling, representing successful admission.",
+        "url": "https://images.unsplash.com/photo-1686624386665-4cd01b96d0f6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA4Mzl8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBzdHVkZW50cyUyMGNvbGxlZ2UlMjBzbWlsaW5nfGVufDB8fHx8MTc3NzgwNTU2OHww&ixlib=rb-4.1.0&q=85",
+        "alt_text": "Indian students smiling"
+      },
+      {
+        "category": "Background / Texture",
+        "description": "Soft blurred background with warm neutral tones to use behind testimonials or form.",
+        "url": "https://images.unsplash.com/photo-1766815868845-e80802957026?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2ODl8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGxpZ2h0JTIwYmVpZ2UlMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3NzgwNTU4OHww&ixlib=rb-4.1.0&q=85",
+        "alt_text": "Abstract light beige background"
+      }
+    ]
+  },
+  "testing": {
+    "data_testid_rules": "All interactive elements (buttons, links, form inputs) MUST include a kebab-case, role-based data-testid attribute. (e.g., 'submit-inquiry-button', 'nav-services-link')."
+  },
+  "business_details": {
+    "name": "GlobalAdmissionService",
+    "contact_phones": ["8856984024", "7499794797"],
+    "email": "globaladmissionservices24@gmail.com",
+    "address": "Office No 3, Third Floor, Near Ginger Hotel, MIDC Pimpri Colony, Pune, Pimpri Chinchwad, Maharashtra 411018",
+    "focus": "Maharashtra (CET & JEE for Engg, NEET for MBBS/BDS/MD, MBA, UG, PG in Private & Deemed Universities)"
+  },
+  "instructions_to_main_agent": [
+    "Use Tailwind CSS extensively. Follow the generous spacing philosophy (use p-12, py-24).",
+    "Ensure 'Outfit' is loaded for headings and 'Manrope' for body (via Google Fonts in index.html).",
+    "Build a custom responsive Bento Grid for the Services section.",
+    "Implement the Student Inquiry Form using react-hook-form and shadcn/ui. Form fields: Name, Email, Phone, City, Current Qualification/Class, Interested Program, Target Year, Message.",
+    "Create a simple '/admin' route (mock authentication or simple table) to view submissions. Include data-testid='leads-table' for testing.",
+    "Do NOT use dummy text/lorem ipsum. Write compelling marketing copy tailored to Maharashtra parents and students.",
+    "Never use generic placeholder images. Use ONLY the media URLs provided in this JSON.",
+    "Do not use dark-mode/neon aesthetics. Stick to the premium, trustworthy light theme."
+  ]
+}
