@@ -28,7 +28,20 @@ Build a website for GlobalAdmissionService business — admission counselling fo
 - **Colors**: Deep Navy #0B2046, Ochre #C88A24, Bone White #FDFBF7
 - **Routes**: `/` (home), `/admin` (dashboard)
 
-## What's Been Implemented — 2026-05-03
+## What's Been Implemented — 2026-05-05 (v2)
+- [x] Multi-page site: `/`, `/services`, `/engineering`, `/medical`, `/mba`, `/contact`, `/admin`
+- [x] Tagline "Your Admission, Our Responsibility" in logo, hero, footer
+- [x] Cleaner blue-white palette (background #F6F9FC, surface_secondary #EAF1F8)
+- [x] Three dedicated program pages with hero, exams, process, top Maharashtra colleges, FAQs (no fee tables — per user request)
+- [x] India-context Pexels imagery throughout
+- [x] WhatsApp floating CTA button (wa.me click-to-chat)
+- [x] Trust strip on home (admissions, years, transparency, 2026 enrolment)
+- [x] SEO: per-page useSEO hook + JSON-LD EducationalOrganization + sitemap.xml + robots.txt
+- [x] Dedicated `/contact` page with phone, WhatsApp, email, address, hours, Google Map embed
+- [x] Header navigation: Home / Engineering / Medical / MBA / Contact
+- [x] Iteration 2 testing: backend 13/13, frontend 97% (all critical flows pass)
+
+## What's Been Implemented — 2026-05-03 (v1)
 - [x] Premium landing page (hero, services bento, about, testimonials, FAQ, contact + inquiry form, footer)
 - [x] Custom logo (graduation cap + typographic wordmark)
 - [x] Student inquiry form (name, email, phone, city, qualification, program, target year, message)

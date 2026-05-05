@@ -40,7 +40,7 @@ const services = [
     sub: "MAH-CET · CAT · CMAT",
     desc: "MBA / PGDM placements in AICTE-approved, autonomous and deemed B-schools with profile-based strategy.",
     tags: ["MAH-CET", "CAT", "PGDM"],
-    img: "https://images.pexels.com/photos/7708814/pexels-photo-7708814.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    img: "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1200",
     span: "md:col-span-4",
   },
   {

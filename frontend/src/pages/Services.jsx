@@ -40,7 +40,7 @@ const services = [
     sub: "MAH-CET · CAT · CMAT · XAT · SNAP",
     desc: "MBA / PGDM guidance across AICTE-approved, autonomous and deemed B-schools. Exam-to-institute matrix, GD-PI-WAT prep, placement benchmarks, specialisation clarity.",
     bullets: ["MAH-CET + CAT strategy", "80+ Pune B-schools", "Mock GD-PI-WAT panels", "Specialisation guidance"],
-    img: "https://images.pexels.com/photos/7708814/pexels-photo-7708814.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    img: "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1200",
   },
 ];
 

@@ -7,7 +7,7 @@ const data = {
   title: "MBA admissions, with a career lens.",
   tagline:
     "From MAH-CET and CAT prep strategy to GDPI mocks, final institute shortlisting and admission paperwork — MBA / PGDM counselling across AICTE-approved, autonomous and deemed institutes.",
-  heroImage: "https://images.pexels.com/photos/7708814/pexels-photo-7708814.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  heroImage: "https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1200",
   seo: {
     title: "MBA Admission Counselling Pune | MAH-CET, CAT, CMAT, SNAP | GlobalAdmissionService",
     description: "MBA & PGDM admission counselling in Pune & Maharashtra — MAH-CET, CAT, CMAT, SNAP, XAT. Direct admissions in SIBM, MIT-SOB, IMDR, Sinhgad, NMIMS and more.",
