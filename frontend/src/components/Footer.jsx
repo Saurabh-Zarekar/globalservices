@@ -8,6 +8,7 @@ const Footer = () => {
         <div className="md:col-span-5">
           <Logo variant="light" />
           <p className="mt-6 text-white/70 text-sm leading-relaxed max-w-md">
+            <span className="text-[#C88A24] font-semibold tracking-wide block mb-2">"Your Admission, Our Responsibility."</span>
             Personalised admission counselling for Engineering, Medical, MBA, UG and PG programs across
             Maharashtra's finest Private and Deemed Universities.
           </p>
@@ -17,6 +18,10 @@ const Footer = () => {
           <div className="text-xs tracking-[0.25em] uppercase font-bold text-[#C88A24] mb-4">Explore</div>
           <ul className="space-y-3 text-sm text-white/80">
             <li><a href="#services" className="hover:text-[#C88A24] transition-colors" data-testid="footer-services">Services</a></li>
+            <li><a href="/services" className="hover:text-[#C88A24] transition-colors" data-testid="footer-all-services">All Services</a></li>
+            <li><a href="/engineering" className="hover:text-[#C88A24] transition-colors" data-testid="footer-engineering">Engineering Admissions</a></li>
+            <li><a href="/medical" className="hover:text-[#C88A24] transition-colors" data-testid="footer-medical">Medical Admissions</a></li>
+            <li><a href="/mba" className="hover:text-[#C88A24] transition-colors" data-testid="footer-mba">MBA Admissions</a></li>
             <li><a href="#about" className="hover:text-[#C88A24] transition-colors" data-testid="footer-about">About</a></li>
             <li><a href="#testimonials" className="hover:text-[#C88A24] transition-colors" data-testid="footer-testimonials">Success Stories</a></li>
             <li><a href="#faq" className="hover:text-[#C88A24] transition-colors" data-testid="footer-faq">FAQ</a></li>

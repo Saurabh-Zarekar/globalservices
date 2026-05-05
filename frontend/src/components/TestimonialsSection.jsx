@@ -56,7 +56,7 @@ const TestimonialsSection = () => {
           {testimonials.map((t, i) => (
             <figure
               key={i}
-              className="break-inside-avoid bg-[#FDFBF7] rounded-3xl p-7 border border-[#0B2046]/5 hover:border-[#C88A24]/30 transition-colors"
+              className="break-inside-avoid bg-[#F6F9FC] rounded-3xl p-7 border border-[#0B2046]/5 hover:border-[#C88A24]/30 transition-colors"
               data-testid={`testimonial-${i}`}
             >
               <Quote className="h-6 w-6 text-[#C88A24]" strokeWidth={1.6} />

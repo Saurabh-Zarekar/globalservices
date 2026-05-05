@@ -15,7 +15,7 @@ const Logo = ({ variant = "dark" }) => {
           Global<span className="text-[#C88A24]">Admission</span>Service
         </span>
         <span className={`text-[10px] tracking-[0.25em] uppercase font-medium mt-1 ${isDark ? "text-[#4A5568]" : "text-white/60"}`}>
-          Counseling Maharashtra
+          Your Admission, Our Responsibility
         </span>
       </div>
     </a>

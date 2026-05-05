@@ -35,7 +35,7 @@ const faqs = [
 
 const FaqSection = () => {
   return (
-    <section id="faq" className="py-20 lg:py-32 bg-[#F3F0E9]/60" data-testid="faq-section">
+    <section id="faq" className="py-20 lg:py-32 bg-[#EAF1F8]/60" data-testid="faq-section">
       <div className="max-w-5xl mx-auto px-6 md:px-10 lg:px-12">
         <div className="text-center mb-14">
           <div className="text-xs tracking-[0.25em] uppercase font-bold text-[#C88A24] mb-4">Frequently asked</div>

@@ -26,7 +26,7 @@ const points = [
 
 const AboutSection = () => {
   return (
-    <section id="about" className="py-20 lg:py-32 bg-[#F3F0E9]/60 relative overflow-hidden" data-testid="about-section">
+    <section id="about" className="py-20 lg:py-32 bg-[#EAF1F8]/60 relative overflow-hidden" data-testid="about-section">
       <div className="max-w-7xl mx-auto px-6 md:px-10 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-start">
         <div className="lg:col-span-5 lg:sticky lg:top-28">
           <div className="relative rounded-3xl overflow-hidden aspect-[4/5] shadow-xl border border-[#0B2046]/10">

@@ -73,7 +73,7 @@ const InquiryForm = () => {
 
       {done ? (
         <div
-          className="mt-10 rounded-2xl bg-[#F3F0E9] border border-[#C88A24]/30 p-8 text-center"
+          className="mt-10 rounded-2xl bg-[#EAF1F8] border border-[#C88A24]/30 p-8 text-center"
           data-testid="inquiry-success-message"
         >
           <CheckCircle2 className="h-12 w-12 mx-auto text-[#C88A24]" strokeWidth={1.6} />

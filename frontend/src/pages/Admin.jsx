@@ -43,7 +43,7 @@ const AdminLogin = ({ onAuth }) => {
   };
 
   return (
-    <div className="min-h-screen bg-[#FDFBF7] flex items-center justify-center p-6" data-testid="admin-login-page">
+    <div className="min-h-screen bg-[#F6F9FC] flex items-center justify-center p-6" data-testid="admin-login-page">
       <div className="w-full max-w-md">
         <div className="flex justify-center mb-10"><Logo /></div>
         <form onSubmit={submit} className="bg-white rounded-3xl border border-[#0B2046]/10 p-8 shadow-xl">
@@ -131,7 +131,7 @@ const Admin = () => {
     "bg-green-100 text-green-800";
 
   return (
-    <div className="min-h-screen bg-[#FDFBF7]" data-testid="admin-dashboard">
+    <div className="min-h-screen bg-[#F6F9FC]" data-testid="admin-dashboard">
       <header className="bg-white border-b border-[#0B2046]/10">
         <div className="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
           <Logo />
@@ -179,7 +179,7 @@ const Admin = () => {
                 {inquiries.map((i) => (
                   <TableRow
                     key={i.id}
-                    className="cursor-pointer hover:bg-[#F3F0E9]/50"
+                    className="cursor-pointer hover:bg-[#EAF1F8]/50"
                     onClick={() => setSelected(i)}
                     data-testid={`lead-row-${i.id}`}
                   >

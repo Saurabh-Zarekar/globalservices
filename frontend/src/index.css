@@ -3,16 +3,16 @@
 @tailwind utilities;
 
 :root {
-    --bg: #FDFBF7;
+    --bg: #F6F9FC;
     --surface: #FFFFFF;
-    --surface-2: #F3F0E9;
+    --surface-2: #EAF1F8;
     --primary: #0B2046;
     --primary-hover: #16346B;
     --accent: #C88A24;
     --accent-hover: #A87016;
     --heading: #0B2046;
     --body: #4A5568;
-    --border-subtle: #E2E8F0;
+    --border-subtle: #DCE5EE;
 }
 
 html, body {
@@ -62,7 +62,7 @@ h1, h2, h3, h4, h5, h6 {
 
 @layer base {
     :root {
-        --background: 40 50% 98%;
+        --background: 210 33% 98%;
         --foreground: 220 60% 16%;
         --card: 0 0% 100%;
         --card-foreground: 220 60% 16%;
@@ -70,9 +70,9 @@ h1, h2, h3, h4, h5, h6 {
         --popover-foreground: 220 60% 16%;
         --primary: 220 72% 16%;
         --primary-foreground: 40 50% 98%;
-        --secondary: 40 32% 94%;
+        --secondary: 210 35% 94%;
         --secondary-foreground: 220 60% 16%;
-        --muted: 40 30% 94%;
+        --muted: 210 35% 94%;
         --muted-foreground: 217 15% 40%;
         --accent: 36 73% 46%;
         --accent-foreground: 0 0% 100%;

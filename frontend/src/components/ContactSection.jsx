@@ -12,7 +12,7 @@ const ContactSection = () => {
           className="w-full h-full object-cover opacity-40"
           loading="lazy"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#FDFBF7] via-[#FDFBF7]/80 to-[#FDFBF7]"></div>
+        <div className="absolute inset-0 bg-gradient-to-b from-[#F6F9FC] via-[#F6F9FC]/80 to-[#F6F9FC]"></div>
       </div>
 
       <div className="max-w-7xl mx-auto px-6 md:px-10 lg:px-12 relative grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">

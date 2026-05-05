@@ -20,13 +20,13 @@ const HeroSection = () => {
           <h1 className="fade-up-1 font-display font-semibold text-[#0B2046] text-5xl sm:text-6xl lg:text-7xl leading-[0.95] tracking-tight">
             Your admission,
             <br />
-            <span className="italic font-light">guided by</span>{" "}
-            <span className="text-[#C88A24]">experts.</span>
+            <span className="italic font-light">our</span>{" "}
+            <span className="text-[#C88A24]">responsibility.</span>
           </h1>
 
           <p className="fade-up-2 mt-8 text-lg lg:text-xl text-[#4A5568] leading-relaxed max-w-xl">
-            Personalised counselling for Engineering (CET / JEE), Medical (NEET), MBA, and all UG & PG programs
-            across Maharashtra's Private and Deemed Universities.
+            Personalised counselling for Engineering (CET / JEE), Medical (NEET), MBA (CAT / MAT / CMAT) and all UG &
+            PG programs across Maharashtra's Private and Deemed Universities.
           </p>
 
           <div className="fade-up-3 mt-10 flex flex-col sm:flex-row gap-4">
